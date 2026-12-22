@@ -1,0 +1,6 @@
+PySide6>=6.8,<7
+dnspython>=2.7,<3
+aiohttp>=3.10,<4
+requests>=2.31
+paramiko>=3.4
+fpdf2>=2.7.9
